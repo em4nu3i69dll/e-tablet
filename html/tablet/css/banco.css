@@ -1,0 +1,322 @@
+.cuadricula-banco-moderna {
+    display: grid;
+    grid-template-rows: auto 1fr;
+    gap: 3vh;
+    height: calc(100% - 10vh);
+}
+
+.tarjeta-saldo-banco {
+    width: 100%;
+}
+
+.caja-estadistica-banco {
+    background: linear-gradient(135deg, var(--accent), var(--accent-secondary));
+    border-radius: var(--radius-lg);
+    padding: 4vh 5vh;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0 15px 30px rgba(0, 0, 0, 0.4);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.detalles-banco-central .etiqueta {
+    font-size: 1.4vh;
+    color: rgba(255, 255, 255, 0.8);
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    font-weight: 600;
+}
+
+.detalles-banco-central .valor {
+    font-size: 5vh;
+    font-weight: 800;
+    color: #fff;
+    letter-spacing: -1px;
+}
+
+.boton-accion-banco {
+    background: rgba(255, 255, 255, 0.15);
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    padding: 1.8vh 4vh;
+    border-radius: 12px;
+    color: #fff;
+    font-weight: 700;
+    display: flex;
+    align-items: center;
+    gap: 1.5vh;
+    cursor: pointer;
+    font-size: 1.6vh;
+    transition: all 0.2s ease;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.boton-accion-banco:hover {
+    background: #fff;
+    color: var(--accent-secondary);
+    transform: translateY(-3px);
+}
+
+.transacciones-contenedor {
+    background: var(--glass);
+    backdrop-filter: blur(10px);
+    border: 1px solid var(--glass-border);
+    border-radius: var(--radius-lg);
+    padding: 3.5vh;
+    display: flex;
+    flex-direction: column;
+    min-height: 0;
+}
+
+.encabezado-transacciones {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 3vh;
+}
+
+.titulo-seccion-banco {
+    font-size: 2.2vh;
+    font-weight: 700;
+    color: #fff;
+    display: flex;
+    align-items: center;
+    gap: 1.5vh;
+}
+
+.titulo-seccion-banco i {
+    color: var(--accent-light);
+}
+
+.contenedor-busqueda {
+    position: relative;
+    display: flex;
+    align-items: center;
+}
+
+.contenedor-busqueda i {
+    position: absolute;
+    left: 2vh;
+    font-size: 1.6vh;
+    color: var(--text-muted);
+}
+
+.contenedor-busqueda input {
+    background: rgba(255, 255, 255, 0.03);
+    border: 1px solid var(--glass-border);
+    border-radius: 10px;
+    padding: 1vh 2vh 1vh 5vh;
+    color: #fff;
+    font-size: 1.5vh;
+    width: 250px;
+    transition: all 0.2s ease;
+}
+
+.contenedor-busqueda input:focus {
+    border-color: var(--accent);
+    background: rgba(255, 255, 255, 0.08);
+    width: 300px;
+}
+
+.lista-transacciones-banco {
+    flex: 1;
+    overflow-y: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 1.2vh;
+    padding-right: 1vh;
+}
+
+.item-transaccion-banco {
+    background: rgba(255, 255, 255, 0.02);
+    border: 1px solid rgba(255, 255, 255, 0.03);
+    border-radius: var(--radius-md);
+    padding: 1.8vh 2.5vh;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    transition: all 0.2s ease;
+}
+
+.item-transaccion-banco:hover {
+    background: rgba(255, 255, 255, 0.05);
+    transform: translateX(5px);
+}
+
+.icono-transaccion-banco {
+    width: 4.5vh;
+    height: 4.5vh;
+    border-radius: 10px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 1.8vh;
+}
+
+.icono-transaccion-banco.cantidad-positiva-banco {
+    background: rgba(76, 175, 80, 0.15);
+    color: #81c784;
+}
+
+.icono-transaccion-banco.cantidad-negativa-banco {
+    background: rgba(244, 67, 54, 0.15);
+    color: #e57373;
+}
+
+.info-transaccion-banco {
+    flex: 1;
+    margin-left: 2vh;
+}
+
+.tipo-transaccion-banco {
+    font-size: 1.6vh;
+    font-weight: 700;
+    color: #fff;
+}
+
+.fecha-transaccion-banco {
+    font-size: 1.2vh;
+    color: var(--text-muted);
+    font-weight: 500;
+}
+
+.cantidad-transaccion-banco {
+    font-size: 2vh;
+    font-weight: 800;
+}
+
+.cantidad-transaccion-banco.cantidad-positiva-banco {
+    color: #81c784;
+}
+
+.cantidad-transaccion-banco.cantidad-negativa-banco {
+    color: #e57373;
+}
+
+.modal-banco {
+    position: absolute;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.8);
+    backdrop-filter: blur(15px);
+    -webkit-backdrop-filter: blur(15px);
+    z-index: 1000;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.contenido-modal-banco {
+    background: #1a0505;
+    border: 1px solid var(--glass-border);
+    border-radius: var(--radius-lg);
+    padding: 5vh;
+    width: 450px;
+    box-shadow: 0 30px 60px rgba(0, 0, 0, 0.8);
+}
+
+.encabezado-modal-banco {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 4vh;
+}
+
+.encabezado-modal-banco h3 {
+    font-size: 2.8vh;
+    font-weight: 800;
+    color: #fff;
+}
+
+.cerrar-modal-banco {
+    color: var(--text-muted);
+    cursor: pointer;
+    font-size: 2.5vh;
+    transition: 0.2s;
+}
+
+.cerrar-modal-banco:hover {
+    color: #fff;
+    transform: rotate(90deg);
+}
+
+.cuerpo-modal-banco {
+    display: flex;
+    flex-direction: column;
+    gap: 3.5vh;
+}
+
+.grupo-entrada {
+    display: flex;
+    flex-direction: column;
+    gap: 1vh;
+}
+
+.grupo-entrada label {
+    font-size: 1.3vh;
+    color: var(--text-muted);
+    font-weight: 800;
+    text-transform: uppercase;
+    letter-spacing: 1.5px;
+}
+
+.grupo-entrada input {
+    background: rgba(255, 255, 255, 0.05);
+    border: 1px solid var(--glass-border);
+    border-radius: 12px;
+    padding: 2vh;
+    color: #fff;
+    font-size: 1.8vh;
+    font-weight: 600;
+}
+
+.grupo-entrada input:focus {
+    border-color: var(--accent);
+    background: rgba(255, 255, 255, 0.08);
+}
+
+.entrada-con-simbolo {
+    position: relative;
+    display: flex;
+    align-items: center;
+}
+
+.entrada-con-simbolo span {
+    position: absolute;
+    left: 2vh;
+    color: var(--accent-light);
+    font-weight: 800;
+    font-size: 2.2vh;
+}
+
+.entrada-con-simbolo input {
+    padding-left: 4.5vh;
+    width: 100%;
+}
+
+.boton-confirmar-banco {
+    background: linear-gradient(135deg, var(--accent), var(--accent-secondary));
+    color: #fff;
+    border: none;
+    border-radius: 12px;
+    padding: 2.2vh;
+    font-weight: 800;
+    font-size: 1.8vh;
+    cursor: pointer;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    transition: 0.3s ease;
+}
+
+.boton-confirmar-banco:hover {
+    filter: brightness(1.2);
+    transform: translateY(-3px);
+    box-shadow: 0 10px 20px rgba(199, 64, 64, 0.4);
+}
+
+.boton-confirmar-banco:disabled {
+    opacity: 0.3;
+    cursor: not-allowed;
+    transform: none;
+}
